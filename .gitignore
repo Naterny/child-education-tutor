@@ -3,3 +3,7 @@ Thumbs.db
 .env
 .env.*
 *.log
+
+# Runtime records. These can contain a child's safety notes.
+child_safety_log.md
+learning_progress.md
